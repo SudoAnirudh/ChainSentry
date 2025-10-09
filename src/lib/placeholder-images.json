@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "login-background",
+      "description": "Abstract technology or blockchain pattern for login page background",
+      "imageUrl": "https://picsum.photos/seed/chainsentry-login/1920/1080",
+      "imageHint": "abstract tech"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://picsum.photos/seed/user-avatar/100/100",
+      "imageHint": "person face"
+    }
+  ]
 }
