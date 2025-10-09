@@ -1,5 +1,5 @@
 import AppLayout from "@/components/dashboard-layout";
-import { PageHeader } from "@/componentspure/page-header";
+import { PageHeader } from "@/components/page-header";
 import VerifyForm from "./verify-form";
 
 export default function VerifyPage() {
